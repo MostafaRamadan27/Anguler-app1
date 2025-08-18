@@ -1,0 +1,14 @@
+button{
+    background-color: #269b84;
+    color: white;
+    &:hover{
+         background-color: #269b84;
+    color: white;
+    }
+}
+h1{
+    color: #2C3E50;
+}
+.header{
+    font-size: 40px;
+}
